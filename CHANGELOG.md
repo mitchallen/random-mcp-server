@@ -6,6 +6,18 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.2.15] - 2026-12-10
+
+Dependency release; no code changes.
+
+### Changed
+
+- deps: bump fastmcp from 4.2.0 to 4.2.3 in the python-minor-patch group (#54)
+- deps: bump the python-minor-patch group (#52, #56)
+- deps: bump faker from 40.63.0 to 40.69.0 in the python-minor-patch group (#57)
+- Gate dependency resolution at 3 days (#51)
+- ci: bump github/codeql-action (#53, #55)
+
 ## [0.2.14] - 2026-11-18
 
 Automated dependency release; no code changes.
@@ -111,7 +123,6 @@ Dependency-refresh release; no behavior or API changes.
 ### Security
 
 - Ships the `pyjwt` 2.13.0 → 2.15.0 fix intended for 0.2.7 (see below).
-
 
 ## [0.2.7] - 2026-10-12
 
@@ -298,7 +309,8 @@ change fixed in 0.2.8, so no 0.2.7 images exist. Its changes ship in 0.2.8._
   (`server_info`, `list_records`, `get_record`, `count_records`, `regenerate`).
 - CI test/bdd workflows and GHCR + Docker Hub publish workflows.
 
-[unreleased]: https://github.com/mitchallen/random-mcp-server/compare/v0.2.14...HEAD
+[unreleased]: https://github.com/mitchallen/random-mcp-server/compare/v0.2.15...HEAD
+[0.2.15]: https://github.com/mitchallen/random-mcp-server/compare/v0.2.14...v0.2.15
 [0.2.14]: https://github.com/mitchallen/random-mcp-server/compare/v0.2.13...v0.2.14
 [0.2.13]: https://github.com/mitchallen/random-mcp-server/compare/v0.2.12...v0.2.13
 [0.2.12]: https://github.com/mitchallen/random-mcp-server/compare/v0.2.11...v0.2.12
