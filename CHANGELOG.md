@@ -6,6 +6,15 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.2.16] - 2026-12-16
+
+Automated dependency release; no code changes.
+
+### Changed
+
+- ci: bump github/codeql-action from 4.39.5 to 4.39.6 in the actions-minor-patch group (#58)
+- deps: bump fastmcp from 4.2.6 to 4.2.8 in the python-minor-patch group (#59)
+
 ## [0.2.15] - 2026-12-10
 
 Dependency release; no code changes.
@@ -309,7 +318,8 @@ change fixed in 0.2.8, so no 0.2.7 images exist. Its changes ship in 0.2.8._
   (`server_info`, `list_records`, `get_record`, `count_records`, `regenerate`).
 - CI test/bdd workflows and GHCR + Docker Hub publish workflows.
 
-[unreleased]: https://github.com/mitchallen/random-mcp-server/compare/v0.2.15...HEAD
+[unreleased]: https://github.com/mitchallen/random-mcp-server/compare/v0.2.16...HEAD
+[0.2.16]: https://github.com/mitchallen/random-mcp-server/compare/v0.2.15...v0.2.16
 [0.2.15]: https://github.com/mitchallen/random-mcp-server/compare/v0.2.14...v0.2.15
 [0.2.14]: https://github.com/mitchallen/random-mcp-server/compare/v0.2.13...v0.2.14
 [0.2.13]: https://github.com/mitchallen/random-mcp-server/compare/v0.2.12...v0.2.13
