@@ -6,6 +6,14 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.2.18] - 2026-12-30
+
+Automated dependency release; no code changes.
+
+### Changed
+
+- deps: bump fastmcp from 4.2.10 to 4.2.11 in the python-minor-patch group (#64)
+
 ## [0.2.17] - 2026-12-23
 
 Automated dependency release; no code changes.
@@ -327,7 +335,8 @@ change fixed in 0.2.8, so no 0.2.7 images exist. Its changes ship in 0.2.8._
   (`server_info`, `list_records`, `get_record`, `count_records`, `regenerate`).
 - CI test/bdd workflows and GHCR + Docker Hub publish workflows.
 
-[unreleased]: https://github.com/mitchallen/random-mcp-server/compare/v0.2.17...HEAD
+[unreleased]: https://github.com/mitchallen/random-mcp-server/compare/v0.2.18...HEAD
+[0.2.18]: https://github.com/mitchallen/random-mcp-server/compare/v0.2.17...v0.2.18
 [0.2.17]: https://github.com/mitchallen/random-mcp-server/compare/v0.2.16...v0.2.17
 [0.2.16]: https://github.com/mitchallen/random-mcp-server/compare/v0.2.15...v0.2.16
 [0.2.15]: https://github.com/mitchallen/random-mcp-server/compare/v0.2.14...v0.2.15
